@@ -31,10 +31,10 @@ The two-minute explanation, the five-minute explanation, the architecture walkth
 
 ## Publication checklist
 
-- [ ] Create a public Git repository named `talent-match`.
-- [ ] Confirm `.env` is not committed. `.env.example` should be committed.
-- [ ] Set the description and topics above.
+- [x] Public repository: https://github.com/manikandanvijayakumarofficial-swe/talent-match
+- [x] `.env` is not in the repository. `.env.example` is.
+- [x] Description and topics are set on the public repository.
 - [x] Document that `JWT_SECRET` is required and is not stored in the repository. See [security.md](security.md).
 - [x] On a machine with Docker, `docker compose up --build` reached a healthy API, and `ApplicationFlowTest` passed (1 test, 0 failures).
 - [ ] Confirm GitHub Actions is green. The workflow runs `mvn -B verify` on Ubuntu, where Docker is available to Testcontainers.
-- [ ] Do not add badges or numbers for traffic, users, or latency.
+- [x] No badges or numbers for traffic, users, or latency.
