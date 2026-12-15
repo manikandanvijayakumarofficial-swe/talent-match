@@ -36,5 +36,5 @@ The two-minute explanation, the five-minute explanation, the architecture walkth
 - [x] Description and topics are set on the public repository.
 - [x] Document that `JWT_SECRET` is required and is not stored in the repository. See [security.md](security.md).
 - [x] On a machine with Docker, `docker compose up --build` reached a healthy API, and `ApplicationFlowTest` passed (1 test, 0 failures).
-- [ ] Confirm GitHub Actions is green. The workflow runs `mvn -B verify` on Ubuntu, where Docker is available to Testcontainers.
+- [x] GitHub Actions is green for the first publish: [run 49527709095](https://github.com/manikandanvijayakumarofficial-swe/talent-match/actions/runs/49527709095). The workflow runs `mvn -B verify` on Ubuntu.
 - [x] No badges or numbers for traffic, users, or latency.
